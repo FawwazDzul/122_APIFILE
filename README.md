@@ -1,74 +1,42 @@
-# 122_APIFILE
-
-Service REST API menggunakan Express.js, PostgreSQL (Sequelize), bcrypt untuk hashing password, JWT untuk autentikasi, dan Multer untuk upload file gambar komik.
-
-## Endpoint API
-
-### Auth (Penulis)
-- `POST /api/register` — Registrasi penulis baru (password di-hash dengan bcrypt)
-- `POST /api/login` — Login penulis dan mendapatkan JWT Bearer Token
-
-### Genre (Memerlukan Bearer Token)
-- `GET /api/genre` — Menampilkan semua genre
-- `GET /api/genre/:id` — Menampilkan detail genre berdasarkan ID
-- `POST /api/genre` — Menambahkan genre baru
-- `PUT /api/genre/:id` — Memperbarui data genre berdasarkan ID
-- `DELETE /api/genre/:id` — Menghapus genre berdasarkan ID
-
-### Komik (Memerlukan Bearer Token)
-- `GET /api/komik` — Menampilkan semua komik beserta relasi penulis dan genre
-- `GET /api/komik/:id` — Menampilkan detail komik berdasarkan ID
-- `POST /api/komik` — Menambahkan komik baru (mendukung upload gambar via `form-data` field `gambar`)
-- `PUT /api/komik/:id` — Memperbarui komik berdasarkan ID (mendukung update gambar via `form-data` field `gambar`)
-- `DELETE /api/komik/:id` — Menghapus komik berdasarkan ID
-
-## Cara Menjalankan
-
-```bash
-npm install
-npm start
-```
-
-Server berjalan di `http://localhost:3000`.
-
 ## Hasil Testing Postman
 
 ### 1. Register (`POST /api/register`)
-<!-- Taruh screenshot hasil testing Register di sini -->
+<img width="1847" height="1078" alt="image" src="https://github.com/user-attachments/assets/f0370568-cb65-479b-9e93-e5db0078c5d7" />
 
 ### 2. Login (`POST /api/login`)
-<!-- Taruh screenshot hasil testing Login di sini -->
+<img width="1858" height="1078" alt="image" src="https://github.com/user-attachments/assets/c231a90a-a05c-48f2-86ae-d4153f3104f9" />
+<img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/0dad4a4c-1609-4f8b-80d5-034c29ca0748" />
 
 ### 3. Genre
 
 #### Create Genre (`POST /api/genre`)
-<!-- Taruh screenshot hasil testing Create Genre di sini -->
+<img width="1860" height="1078" alt="image" src="https://github.com/user-attachments/assets/941b8673-61e4-4c57-8fb2-310c99b84945" />
 
 #### Get All Genre (`GET /api/genre`)
-<!-- Taruh screenshot hasil testing Get All Genre di sini -->
+<img width="1862" height="1078" alt="image" src="https://github.com/user-attachments/assets/43d22e58-92b3-49ce-8de4-47061710e164" />
 
 #### Get Genre by ID (`GET /api/genre/:id`)
-<!-- Taruh screenshot hasil testing Get Genre by ID di sini -->
+<img width="1860" height="1078" alt="image" src="https://github.com/user-attachments/assets/b012faf0-07da-46df-8594-ec87dc7e6b31" />
 
 #### Update Genre (`PUT /api/genre/:id`)
-<!-- Taruh screenshot hasil testing Update Genre di sini -->
+<img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/56be65af-2f35-451d-9ed9-b06255ece97e" />
 
 #### Delete Genre (`DELETE /api/genre/:id`)
-<!-- Taruh screenshot hasil testing Delete Genre di sini -->
+<img width="1850" height="1078" alt="image" src="https://github.com/user-attachments/assets/b3d7911e-743d-4735-abe2-0ad49fbb7078" />
 
 ### 4. Komik
 
 #### Create Komik + Upload File (`POST /api/komik`)
-<!-- Taruh screenshot hasil testing Create Komik dengan upload file di sini -->
+<img width="1856" height="1077" alt="image" src="https://github.com/user-attachments/assets/9ba4027e-9a39-4ba6-875f-8d7c1e9d4879" />
 
 #### Get All Komik (`GET /api/komik`)
-<!-- Taruh screenshot hasil testing Get All Komik di sini -->
+<img width="1856" height="1078" alt="image" src="https://github.com/user-attachments/assets/9d978cff-4568-4c9a-9a37-4602fcf11f49" />
 
 #### Get Komik by ID (`GET /api/komik/:id`)
-<!-- Taruh screenshot hasil testing Get Komik by ID di sini -->
+<img width="1856" height="1078" alt="image" src="https://github.com/user-attachments/assets/79d2ffe0-907b-4462-8227-4a1269cdd63d" />
 
 #### Update Komik (`PUT /api/komik/:id`)
-<!-- Taruh screenshot hasil testing Update Komik di sini -->
+<img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/43cd8a8b-9ce8-4b6b-93a7-78cb4ccec4bd" />
 
 #### Delete Komik (`DELETE /api/komik/:id`)
-<!-- Taruh screenshot hasil testing Delete Komik di sini -->
+<img width="1857" height="1066" alt="image" src="https://github.com/user-attachments/assets/59f58071-9457-4fe9-86e3-6038741a8cca" />
